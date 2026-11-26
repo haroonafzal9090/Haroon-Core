@@ -1,0 +1,19 @@
+# SBT / Scala build output
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.scala-build/
+
+# IDE / OS
+.idea/
+.vscode/*.log
+.DS_Store
+Thumbs.db
+
+# Generated simulation artifacts
+*.vcd
+*.fst
+*.fir
+*.anno.json
